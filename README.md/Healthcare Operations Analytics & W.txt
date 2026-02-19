@@ -1,0 +1,89 @@
+Healthcare Operations Analytics & Wait-Time Prediction
+🧠 Project Overview
+
+This project analyzes hospital operational data to evaluate patient flow, service efficiency, and patient experience. It combines descriptive analytics, interactive business intelligence dashboards, and predictive modeling to identify bottlenecks and forecast patient wait times.
+
+🎯 Objectives
+
+Analyze patient wait times and operational performance
+
+Identify high-load departments and admission patterns
+
+Understand patient demographics and satisfaction levels
+
+Provide interactive insights for decision-making
+
+Predict patient wait times using machine learning
+
+🧰 Tools & Technologies
+
+Python — Data cleaning, EDA, feature engineering
+
+Pandas, NumPy, Matplotlib — Data analysis
+
+Scikit-learn — Machine learning model
+
+Power BI — Interactive dashboard & visualization
+
+SQL (optional) — Data querying
+
+Excel — Initial exploration
+
+📊 Key Analysis Performed
+
+Patient flow analysis across departments
+
+Wait time distribution and trends over time
+
+Admission patterns and severity indicators
+
+Patient demographics (age, gender)
+
+Satisfaction analysis
+
+Department workload comparison
+
+📈 Dashboard Features
+
+Executive KPIs (Total patients, wait time, admissions, satisfaction)
+
+Department performance metrics
+
+Time-series trend analysis
+
+Demographic insights
+
+Interactive filters (Department & Date slicers)
+
+🤖 Predictive Modeling
+
+A machine learning model was developed to estimate patient wait times based on demographic and operational features such as age, department, admission status, and case complexity.
+
+Model Performance:
+Mean Absolute Error ≈ 13 minutes
+
+🔎 Key Insights
+
+Certain departments experience higher patient volume and longer delays
+
+Admission rates vary significantly across departments
+
+Wait times fluctuate over time, indicating peak demand periods
+
+Patient demographics influence service demand
+
+Predictive modeling can support proactive resource planning
+
+💼 Business Impact
+
+This solution enables hospital administrators to:
+
+Identify operational bottlenecks
+
+Optimize staffing and resources
+
+Monitor service efficiency
+
+Improve patient experience
+
+Make data-driven decisions
